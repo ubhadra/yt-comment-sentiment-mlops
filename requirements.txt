@@ -6,3 +6,7 @@ matplotlib
 nltk
 scikit-learn
 wordcloud
+mlflow
+boto3
+awscli
+dotenv
