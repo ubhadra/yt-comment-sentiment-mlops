@@ -199,7 +199,14 @@ cython_debug/
 
 Step1_yt_comment_prepProcessing.ipynb
 Step2_Building_Baseline_Model.ipynb
-experiment.ipynb
+Step3_experiment.ipynb
+Step4_ImproveBaseLine.ipynb
+Step5_Experiment1.ipynb
+Step6_Experiment2.ipynb
+Step7_Experiment3.ipynb
+Step8_Experiment4.ipynb
+Step9_Experiment5.ipynb
+Step10_Experiment6.ipynb
 reddit_preprocessing.csv
 dataset.csv
 
