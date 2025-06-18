@@ -197,4 +197,12 @@ cython_debug/
 
 
 
-yt_comment_prepProcessing.ipynb
+Step1_yt_comment_prepProcessing.ipynb
+Step2_Building_Baseline_Model.ipynb
+experiment.ipynb
+reddit_preprocessing.csv
+dataset.csv
+
+
+
+.env
