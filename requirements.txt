@@ -10,3 +10,8 @@ mlflow
 boto3
 awscli
 dotenv
+optuna
+xgboost
+imbalanced-learn
+lightgbm
+plotly
