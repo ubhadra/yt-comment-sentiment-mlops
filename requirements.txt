@@ -17,3 +17,4 @@ lightgbm
 plotly
 cookiecutter
 dvc
+pyyaml
